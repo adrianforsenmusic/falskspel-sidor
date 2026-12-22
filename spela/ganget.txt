@@ -1,0 +1,22 @@
+{ns} ex|{ns} ex|Relation|Relationship
+{ns} sökhistorik|{ns} search history|Mobil|Phone
+{n} på efterfesten|{n} at the afterparty|Sent|Late
+{n} dagen efter|{n} the morning after|Soffa|Sofa
+{ns} dolda talang|{ns} hidden talent|Oväntat|Unexpected
+{ns} värsta frisyr|{ns} worst haircut|Spegel|Mirror
+{n} i en bastu med kungen|{n} in a sauna with the King|Svett|Sweat
+{n} som statsminister|{n} as prime minister|Makt|Power
+{ns} dejtingprofil|{ns} dating profile|Bilder|Photos
+{n} bakom ratten|{n} behind the wheel|Fart|Speed
+{n} på Paradise Hotel|{n} on Love Island|Pool|Pool
+{ns} mamma|{ns} mum|Familj|Family
+{n} som bebis|{n} as a baby|Liten|Small
+{ns} danssteg|{ns} dance moves|Rörelse|Movement
+{ns} pokerfejs|{ns} poker face|Ansikte|Face
+{n} utan mobil i en vecka|{n} without a phone for a week|Tomt|Empty
+{ns} låtsasaccent|{ns} fake accent|Låter|Sounds
+{ns} begravningstal|{ns} eulogy|Känslor|Feelings
+{n} i strumpbyxor|{n} in tights|Tajt|Tight
+{ns} kylskåp|{ns} fridge|Kallt|Cold
+En klon av {n}|A clone of {n}|Dubbelt|Double
+{n} fast i en hiss|{n} stuck in a lift|Trångt|Cramped

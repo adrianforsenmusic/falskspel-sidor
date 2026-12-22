@@ -1,0 +1,104 @@
+Tacos|Tacos|Kebab|Kebab
+Glögg|Mulled wine|Varm choklad|Hot chocolate
+Julgran|Christmas tree|Midsommarstång|Maypole
+Tomten|Santa Claus|Påskharen|The Easter Bunny
+Julbord|Christmas buffet|Kräftskiva|Crayfish party
+Pepparkaka|Gingerbread|Kanelbulle|Cinnamon bun
+Knäck|Toffee|Lösgodis|Pick and mix
+Zlatan|Zlatan|Cristiano Ronaldo|Cristiano Ronaldo
+Messi|Messi|Haaland|Haaland
+Batman|Batman|Spindelmannen|Spider-Man
+Harry Potter|Harry Potter|Gandalf|Gandalf
+Shrek|Shrek|Hulken|The Hulk
+Barbie|Barbie|Askungen|Cinderella
+Pippi Långstrump|Pippi Longstocking|Wednesday Addams|Wednesday Addams
+Dracula|Dracula|Zombie|Zombie
+Bali|Bali|Thailand|Thailand
+Paris|Paris|Venedig|Venice
+Las Vegas|Las Vegas|Dubai|Dubai
+Liseberg|Liseberg amusement park|Gröna Lund|Gröna Lund amusement park
+IKEA|IKEA|Ullared|Ullared superstore
+Systembolaget|The liquor store|Apoteket|The pharmacy
+Gymmet|The gym|Simhallen|The swimming pool
+Bastu|Sauna|Badtunna|Hot tub
+Tandläkaren|The dentist|Frisören|The hairdresser
+Bröllop|Wedding|Begravning|Funeral
+Första dejten|First date|Jobbintervju|Job interview
+Nattklubb|Nightclub|Karaokebar|Karaoke bar
+Festival|Festival|Fotbollsmatch|Football match
+Flygplats|Airport|Tågstation|Train station
+Hiss|Elevator|Rulltrappa|Escalator
+Champagne|Champagne|Öl|Beer
+Kaffe|Coffee|Te|Tea
+Energidryck|Energy drink|Julmust|Christmas soda
+Pizza|Pizza|Hamburgare|Burger
+Sushi|Sushi|Sill|Pickled herring
+Popcorn|Popcorn|Chips|Crisps
+Glass|Ice cream|Prinsesstårta|Princess cake
+Avokado|Avocado|Kiwi|Kiwi
+Ketchup|Ketchup|Kebabsås|Kebab sauce
+Hund|Dog|Katt|Cat
+Pingvin|Penguin|Isbjörn|Polar bear
+Älg|Moose|Ren|Reindeer
+Haj|Shark|Krokodil|Crocodile
+Geting|Wasp|Mygga|Mosquito
+Orm|Snake|Mask|Worm
+Papegoja|Parrot|Mås|Seagull
+Tesla|Tesla|Volvo|Volvo
+Elsparkcykel|Electric scooter|Skateboard|Skateboard
+Motorcykel|Motorcycle|Epatraktor|EPA tractor
+Kryssning|Cruise|Husvagn|Caravan
+Tandborste|Toothbrush|Hårborste|Hairbrush
+Dammsugare|Vacuum cleaner|Gräsklippare|Lawnmower
+Airfryer|Air fryer|Mikrovågsugn|Microwave
+Paraply|Umbrella|Solglasögon|Sunglasses
+Plånbok|Wallet|Nycklar|Keys
+Väckarklocka|Alarm clock|Brandvarnare|Smoke alarm
+Tatuering|Tattoo|Piercing|Piercing
+Peruk|Wig|Lösskägg|Fake beard
+Högklackat|High heels|Skridskor|Skates
+Morgonrock|Bathrobe|Pyjamas|Pyjamas
+Polis|Police officer|Dörrvakt|Bouncer
+Läkare|Doctor|Veterinär|Vet
+DJ|DJ|Dirigent|Conductor
+Clown|Clown|Trollkarl|Magician
+Pirat|Pirate|Viking|Viking
+Spion|Spy|Lönnmördare|Assassin
+Präst|Priest|Domare|Judge
+Mäklare|Estate agent|Bilförsäljare|Car salesman
+Svärmor|Mother-in-law|Chefen|Your boss
+Exet|Your ex|Bästa vännen|Your best friend
+Melodifestivalen|Melodifestivalen|Eurovision|Eurovision
+Robinson|Expedition Robinson|Paradise Hotel|Paradise Hotel
+Titanic|Titanic|Hajen|Jaws
+Friends|Friends|The Office|The Office
+Stranger Things|Stranger Things|Wednesday|Wednesday
+GTA 6|GTA 6|Formel 1|Formula 1
+Minecraft|Minecraft|Lego|Lego
+Poker|Poker|Schack|Chess
+Monopol|Monopoly|Bingo|Bingo
+Bowling|Bowling|Curling|Curling
+Golf|Golf|Tennis|Tennis
+Padel|Padel|Pingis|Table tennis
+Boxning|Boxing|Fäktning|Fencing
+Yoga|Yoga|Meditation|Meditation
+Slalom|Slalom skiing|Vattenskidor|Water skiing
+Fallskärmshopp|Skydiving|Bungyjump|Bungee jump
+Nyårsafton|New Year's Eve|Födelsedag|Birthday
+Fyrverkeri|Fireworks|Åska|Thunderstorm
+Norrsken|Northern lights|Regnbåge|Rainbow
+Månen|The Moon|Solen|The Sun
+Vulkan|Volcano|Geysir|Geyser
+Tinder|Tinder|LinkedIn|LinkedIn
+Swish|Swish payment|Kontanter|Cash
+ChatGPT|ChatGPT|Google|Google
+Instagram|Instagram|TikTok|TikTok
+Midsommar|Midsummer|Halloween|Halloween
+Tvättstugan|The laundry room|Soprummet|The bin room
+Fredagsmys|Cosy Friday|Hemmafest|House party
+Bakfylla|Hangover|Magsjuka|Stomach bug
+Klassåterträff|Class reunion|Släktkalas|Family gathering
+Saxofon|Saxophone|Säckpipa|Bagpipes
+Techno|Techno|Dansband|Swedish dance band
+Royal flush|Royal flush|Enarmad bandit|Slot machine
+Bluff|Bluff|Alibi|Alibi

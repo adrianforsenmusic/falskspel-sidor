@@ -1,0 +1,57 @@
+Hur många timmar sov du i natt?|How many hours did you sleep last night?|Hur många koppar kaffe klarar du på en dag?|How many cups of coffee can you handle in a day?
+Hur många par skor äger du?|How many pairs of shoes do you own?|Hur många t-shirts äger du?|How many T-shirts do you own?
+Hur många minuter tar du i duschen?|How many minutes do you spend in the shower?|Hur många minuter tar det för dig att göra dig klar för fest?|How many minutes do you need to get ready for a party?
+Vem här skulle klara sig längst på en öde ö?|Who here would last longest on a desert island?|Vem här skulle vara roligast att fastna i en hiss med?|Who here would be the most fun to be stuck in an elevator with?
+Vem här skulle bli kändast på TikTok?|Who here would become the most famous on TikTok?|Vem här skulle göra bäst ifrån sig i Melodifestivalen?|Who here would do best in Eurovision?
+Vem här skulle bli bäst statsminister?|Who here would make the best prime minister?|Vem här skulle bli bäst sektledare?|Who here would make the best cult leader?
+Vem här kommer alltid för sent?|Who here is always late?|Vem här glömmer alltid något hemma?|Who here always forgets something at home?
+Vem här skulle ringa dig klockan tre på natten?|Who here would call you at three in the morning?|Vem här skulle du ringa om du hamnade i trubbel?|Who here would you call if you got into trouble?
+Säg en maträtt du kan äta varje dag|Name a dish you could eat every day|Säg maträtten du lagar bäst|Name the dish you cook best
+Säg en maträtt du inte står ut med|Name a food you can't stand|Säg maträtten som luktar mest|Name the food that smells the most
+Vad skulle du köpa först om du vann en miljon?|What would you buy first if you won a million?|Vad är det dyraste du skulle köpa utan att skämmas?|What's the priciest thing you'd buy without shame?
+Vilken superkraft vill du ha?|Which superpower do you want?|Vilken superkraft vore jobbigast att ha?|Which superpower would be the most annoying to have?
+Vilket djur skulle du vilja vara?|Which animal would you like to be?|Vilket djur skulle du vinna mot i brottning?|Which animal could you beat at wrestling?
+Säg ett land du vill resa till|Name a country you want to visit|Säg ett land med riktigt god mat|Name a country with great food
+Säg en låt som får dig att dansa|Name a song that makes you dance|Säg en låt du kan hela texten till|Name a song you know all the lyrics to
+Säg en låt du är trött på|Name a song you're tired of|Säg en låt som passar på begravning|Name a song that suits a funeral
+Säg en film du kan se om och om igen|Name a film you can rewatch forever|Säg en film som fick dig att gråta|Name a film that made you cry
+Hur många länder har du varit i?|How many countries have you been to?|Hur många länder kan du peka ut på en karta?|How many countries can you point out on a map?
+Hur många armhävningar klarar du?|How many push-ups can you do?|Hur många hotdogs skulle du klara på raken?|How many hot dogs could you eat in a row?
+Hur många olästa mejl har du?|How many unread emails do you have?|Hur många bilder har du i mobilen?|How many photos are on your phone?
+Hur gammal var du när du blev kysst första gången?|How old were you at your first kiss?|Hur gammal var du när du slutade tro på tomten?|How old were you when you stopped believing in Santa?
+Vilken tid gick du upp i dag?|What time did you get up today?|Vilken tid är det okej att ringa någon på en lördag?|What time is it okay to call someone on a Saturday?
+Vad är det bästa med julen?|What's the best thing about Christmas?|Vad är det jobbigaste med julen?|What's the most annoying thing about Christmas?
+Vad brukar du önska dig i julklapp?|What do you usually wish for at Christmas?|Vad är den tråkigaste julklappen?|What's the most boring Christmas gift?
+Vem här fuskar mest i sällskapsspel?|Who here cheats most at board games?|Vem här är sämst på att förlora?|Who here is the worst loser?
+Vem här har bäst pokerface?|Who here has the best poker face?|Vem här skulle du låna ut pengar till?|Who here would you lend money to?
+Vem här skulle överleva en zombieapokalyps?|Who here would survive a zombie apocalypse?|Vem här skulle dö först i en skräckfilm?|Who here would die first in a horror film?
+Vem här dansar bäst?|Who here dances best?|Vem här dansar mest när ingen ser på?|Who here dances most when nobody's watching?
+Vem här skulle gifta sig i Las Vegas?|Who here would get married in Las Vegas?|Vem här skulle bli utslängd från ett kasino?|Who here would get thrown out of a casino?
+Hur nöjd är du med din dag, 1 till 10?|How happy are you with today, 1 to 10?|Hur bra är du på att ljuga, 1 till 10?|How good a liar are you, 1 to 10?
+Hur stark mat klarar du, 1 till 10?|How spicy can you go, 1 to 10?|Hur bra är du på att sjunga, 1 till 10?|How well can you sing, 1 to 10?
+Hur rädd är du för spindlar, 1 till 10?|How scared of spiders are you, 1 to 10?|Hur rädd är du för höjder, 1 till 10?|How scared of heights are you, 1 to 10?
+Hur svartsjuk är du, 1 till 10?|How jealous are you, 1 to 10?|Hur tävlingsinriktad är du, 1 till 10?|How competitive are you, 1 to 10?
+Säg något du alltid har i kylskåpet|Name something always in your fridge|Säg något du alltid har i väskan|Name something always in your bag
+Säg något man inte ska säga till chefen|Name something you shouldn't say to your boss|Säg något man inte ska säga på första dejten|Name something you shouldn't say on a first date
+Säg något man gör på bröllop|Name something people do at weddings|Säg något man gör på personalfest|Name something people do at office parties
+Säg något som luktar gott|Name something that smells good|Säg något som känns mjukt|Name something that feels soft
+Säg något du är rädd för|Name something you're scared of|Säg något som gör dig arg i trafiken|Name something that makes you angry in traffic
+Vad gör du när du inte kan sova?|What do you do when you can't sleep?|Vad gör du när du har tråkigt på jobbet?|What do you do when you're bored at work?
+Vad är din sämsta vana?|What's your worst habit?|Vad gör du när ingen ser?|What do you do when nobody's watching?
+Vilken kändis vill du äta middag med?|Which celebrity would you have dinner with?|Vilken kändis skulle du vilja byta liv med?|Which celebrity would you swap lives with?
+Vilken kändis påminner du om?|Which celebrity are you like?|Vilken kändis skulle spela dig på film?|Which celebrity would play you in a film?
+Vilket yrke drömde du om som barn?|What was your childhood dream job?|Vilket yrke skulle du vara sämst på?|Which job would you be worst at?
+Hur mycket skulle du betala för en konsertbiljett?|How much would you pay for a concert ticket?|Hur mycket skulle du betala för en middag för två?|How much would you pay for a dinner for two?
+Hur mycket pengar vore för mycket att förlora på en pokerkväll?|How much money is too much to lose on a poker night?|Hur mycket pengar vore för mycket för en frisyr?|How much money is too much for a haircut?
+Hur länge klarar du dig utan mobilen?|How long can you go without your phone?|Hur länge klarar du dig utan att prata?|How long can you go without talking?
+Hur många selfies tog du den här veckan?|How many selfies did you take this week?|Hur många gånger svor du i dag?|How many times did you swear today?
+Vilken app använder du mest?|Which app do you use the most?|Vilken app borde du ta bort?|Which app should you delete?
+Vad tar du med dig om huset brinner?|What do you grab if the house is on fire?|Vad saknar du mest på en lång resa?|What do you miss most on a long trip?
+Säg ett ord som beskriver personen till vänster|Describe the person on your left in one word|Säg ett ord som beskriver dig själv på fest|Describe yourself at a party in one word
+Vad är det konstigaste du har gråtit till?|What's the strangest thing you've cried at?|Vad är det konstigaste du har skrattat åt på en begravning?|What's the strangest thing you've laughed at during a funeral?
+Vem här skulle råka gifta sig i Las Vegas?|Who here would accidentally get married in Las Vegas?|Vem här skulle råka hamna i fängelse utomlands?|Who here would accidentally end up in jail abroad?
+Vilket djur skulle du vinna mot i ett slagsmål?|Which animal could you beat in a fight?|Vilket djur skulle du vilja ha som chef?|Which animal would you want as your boss?
+Vad skulle du göra om du var osynlig i en timme?|What would you do if you were invisible for an hour?|Vad skulle du göra om du var statsminister i en timme?|What would you do if you were prime minister for an hour?
+Vem här skulle överleva kortast tid i en skräckfilm?|Who here would die first in a horror film?|Vem här skulle åka ut först ur Robinson?|Who here would be voted off Survivor first?
+Vad skulle stå på din gravsten?|What would it say on your gravestone?|Vad skulle din självbiografi heta?|What would your autobiography be called?
+Hur mycket skulle du ta betalt för att raka huvudet?|How much would you charge to shave your head?|Hur mycket skulle du ta betalt för att tatuera in någon annans namn?|How much would you charge to get someone else's name tattooed?
