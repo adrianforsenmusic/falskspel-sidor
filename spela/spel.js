@@ -1,6 +1,6 @@
 import { connect } from "./nat.js";
 import { qr } from "./qr.js";
-import { load, deal, score, MODES } from "./motor.js";
+import { load, deal, score, MODES, themes, bank } from "./motor.js";
 
 const ABC = "ABCDEFGHJKLMNPRSTUVXYZ", MAXW = 10, MAXP = 16;
 const app = document.getElementById("app"), $ = id => document.getElementById(id);
@@ -30,6 +30,7 @@ const seg = (opts, val, f) => el("div", { class: "seg" }, opts.map(([v, t]) => b
 
 // ---- Rita om, men aldrig medan någon skriver eller kikar
 let dirty = false, holding = false;
+const draft = { extra: "", lista: "" };
 const busy = () => holding || /^(INPUT|TEXTAREA)$/.test(document.activeElement?.tagName ?? "");
 function render(force) {
   if (!force && busy()) { dirty = true; return; }
@@ -42,7 +43,7 @@ function render(force) {
   scrollTo(0, x);
 }
 document.addEventListener("focusout", () => setTimeout(() => dirty && render(), 60));
-let lastStage = ""; const top = k => { if (k !== lastStage) { lastStage = k; document.activeElement?.blur?.(); scrollTo(0, 0); passing = voter = null; } };
+let lastStage = ""; const top = k => { if (k !== lastStage) { lastStage = k; holding = false; document.activeElement?.blur?.(); scrollTo(0, 0); passing = voter = null; } };
 
 function words() {
   const list = el("div", { style: "display:grid;gap:8px" }), n = el("span", { id: "antal" }), inp = el("input", { id: "ord", maxlength: 40, placeholder: "Något bara ni fattar", autocomplete: "off", enterkeyhint: "done", "aria-label": "Nytt ord" });
@@ -96,7 +97,7 @@ document.addEventListener("click", () => wake && !wake.released || awake());
 setInterval(() => { if (role === "guest") hello(); if (role === "host" && H.stage === "lobby") render(); }, 6000);
 
 // ---- Gästen
-function join(c) { code = c; role = "guest"; S = null; notice = ""; put("rum", { role, code }); history.replaceState(null, "", "#" + c); online("d/" + me.id); render(true); }
+function join(c) { code = c; role = "guest"; S = null; notice = ""; myVote = []; myDone = false; voteRound = 0; put("rum", { role, code }); history.replaceState(null, "", "#" + c); online("d/" + me.id); render(true); }
 function hello() { net?.send("u", { k: "hi", id: me.id, name: me.name, words: me.words, vote: voteRound ? { r: voteRound, v: myVote, d: myDone } : null }); if (role === "guest" && S && Date.now() - lastState > 20000) render(); }
 function fromHost(m) {
   if (m.k === "bort") { stop(m.full ? "Rummet är fullt." : "Ledaren stängde rummet eller tog bort dig."); return; }
@@ -104,7 +105,8 @@ function fromHost(m) {
   const late = Date.now() - lastState > 20000, same = S && JSON.stringify({ ...S, n: 0, v: 0 }) === JSON.stringify({ ...m, n: 0, v: 0 });
   if (S?.stage !== m.stage && m.stage === "card") navigator.vibrate?.([40, 60, 40]);
   if (m.round !== voteRound && m.stage !== "lobby") { voteRound = m.round; myVote = []; myDone = false; }
-  lastState = Date.now(); S = m; if (!same || late) render();
+  const moved = !S || S.stage !== m.stage || S.round !== m.round;
+  lastState = Date.now(); S = m; if (!same || late) render(moved && !holding);
 }
 function stop(msg = "") { if (role === "guest") net?.send("u", { k: "hejda", id: me.id }); const n = net; net = null; setTimeout(() => n?.end(), 600); role = null; S = H = null; code = ""; notice = msg; joinCode = ""; put("rum", null); put("vard", null); history.replaceState(null, "", location.pathname); render(true); }
 const leaveBtn = () => btn("✕", () => { if (confirm(role === "host" ? "Stänga rummet för alla?" : "Lämna rummet?")) { if (role === "host") H.players.forEach(x => !x.local && net?.send("d/" + x.id, { k: "bort" })); stop(); } }, "x", { "aria-label": role === "host" ? "Stäng rummet" : "Lämna rummet" });
@@ -142,7 +144,7 @@ function result(r, names) {
 // ---- Ledaren
 function open(old) {
   role = "host"; notice = "";
-  H = old ?? { code: hostCode ?? [...crypto.getRandomValues(new Uint8Array(5))].map(b => ABC[b % ABC.length]).join(""), mode: "classic", lang: "sv", words: "pot", fakes: 1, players: [{ id: me.id, name: me.name, score: 0, local: true }], pots: {}, extra: [], round: 0, stage: "lobby", deal: null, votes: {}, done: [], guessed: false, used: [], out: [], v: 0 };
+  H = old ?? { code: hostCode ?? [...crypto.getRandomValues(new Uint8Array(5))].map(b => ABC[b % ABC.length]).join(""), mode: "classic", lang: "sv", words: "pot", theme: "", fakes: 1, players: [{ id: me.id, name: me.name, score: 0, local: true }], pots: {}, extra: [], round: 0, stage: "lobby", deal: null, votes: {}, done: [], guessed: false, used: [], out: [], v: Date.now() };
   code = H.code; put("rum", { role, code }); history.replaceState(null, "", location.pathname); saveHost(); online("u"); render(true);
 }
 const saveHost = () => put("vard", H);
@@ -181,8 +183,10 @@ function fromGuest(m) {
 function start() {
   if (H.players.length < MODES[H.mode].min) return;
   step(() => {
+    // Den som tappats får sitt kort på ledarens telefon. fromGuest ändrar tillbaka när telefonen svarar.
+    H.players.forEach(x => { if (!x.local && Date.now() - (seen[x.id] ?? 0) > 20000) x.local = true; });
     if (H.stage === "result") { const r = res().points; H.players.forEach(x => x.score += r[x.id] ?? 0); }
-    H.deal = deal({ mode: H.mode, players: H.players, pot: pot(), words: H.words, lang: H.lang, fakes: H.fakes, used: H.used });
+    H.deal = deal({ mode: H.mode, players: H.players, pot: pot(), words: H.words, theme: H.theme, lang: H.lang, fakes: H.fakes, used: H.used });
     H.round++; H.stage = "card"; H.votes = {}; H.done = []; H.guessed = false; passing = voter = null;
   });
 }
@@ -193,14 +197,18 @@ function host() {
   const out = [bar(H.stage === "lobby" ? "Du är ledare" : `Rum ${code}, runda ${H.round}`), !up && el("div", { class: "note", role: "status" }, "Kopplar upp rummet...")];
   if (H.stage === "lobby") {
     const m = MODES[H.mode], ok = H.players.length >= m.min, extra = el("input", { id: "extra", maxlength: 16, placeholder: "Någon utan telefon", autocomplete: "off", "aria-label": "Namn på någon utan telefon" });
-    const add = () => { const n = clean(extra.value, 16); extra.value = ""; if (n && H.players.length < MAXP) step(() => H.players.push({ id: uid(), name: unique(n), score: 0, local: true })); };
+    const add = () => { const n = clean(extra.value, 16); extra.value = draft.extra = ""; if (n && H.players.length < MAXP) step(() => H.players.push({ id: uid(), name: unique(n), score: 0, local: true })); };
+    extra.value = draft.extra; extra.addEventListener("input", () => { draft.extra = extra.value; });
     extra.addEventListener("keydown", e => e.key === "Enter" && add());
-    const paste = el("textarea", { id: "lista", rows: 3, placeholder: "Klistra in fler ord, ett per rad", "aria-label": "Fler ord till potten" });
+    const theme = el("textarea", { id: "tema", rows: 2, maxlength: 600, placeholder: "bryggeri, Mallorca, fotboll", autocomplete: "off" }); theme.value = H.theme ?? "";
+    theme.addEventListener("input", () => { H.theme = theme.value; saveHost(); }); theme.addEventListener("blur", () => setTimeout(() => render(), 80));
+    const paste = el("textarea", { id: "lista", rows: 3, placeholder: "Klistra in upp till 5 000 ord, ett per rad", "aria-label": "Fler ord till potten" });
+    paste.value = draft.lista; paste.addEventListener("input", () => { draft.lista = paste.value; });
     return [...out, el("div", { class: "sheet" }, el("div", { class: "qr", html: qr(link(code)), role: "img", "aria-label": "QR-kod till rummet" }), el("div", { class: "code", id: "rumskod" }, code), p("Skanna med kameran så är ni med.", "mid"), btn("Skicka länken", async () => { try { if (navigator.share) await navigator.share({ title: "Pokerfejk", text: "Gå med i rummet och skriv dina tio sjukaste ord", url: link(code) }); else { await navigator.clipboard.writeText(link(code)); alert("Länken är kopierad."); } } catch { /* avbröt */ } }, "btn red")),
       el("div", { class: "sheet" }, el("div", { class: "lab", id: "irummet" }, `${H.players.length} i rummet, ${pot().length} hemliga ord i potten`), H.players.map(x => el("div", { class: "line" }, el("i", { class: "dot" + (on(x) ? " on" : "") }), el("b", null, x.name), x.id === me.id ? me.words.length + " ord" : x.local ? "utan telefon" : on(x) ? (H.pots[x.id]?.length ?? 0) + " ord" : "borta", x.id !== me.id && btn("✕", () => step(() => { H.players = H.players.filter(q => q !== x); if (!x.local) { H.out.push(x.id); net?.send("d/" + x.id, { k: "bort" }); } }), "", { "aria-label": "Ta bort " + x.name }))), el("div", { class: "row" }, extra, btn("+", add, "plus", { "aria-label": "Lägg till någon utan telefon", onpointerdown: e => e.preventDefault() }))),
       words(), el("div", { class: "modes" }, Object.entries(MODES).map(([k, x]) => btn([el("span", { class: "suit" + ("♥♦".includes(x.s) ? " redsuit" : "") }, x.s), h2(x.t), el("span", null, x.d), el("span", { class: "soft" }, (x.poker ? "Fysisk poker, från " : "Från ") + x.min + " spelare")], () => step(() => H.mode = k), "mode" + (k === H.mode ? " on" : ""), { "aria-pressed": String(k === H.mode) }))),
       btn(ok ? "Dela ut" : `Behöver ${m.min} spelare`, start, "btn", { id: "dela", disabled: !ok }),
-      el("div", { class: "sheet" }, el("div", { class: "lab" }, "Orden kommer från"), seg([["pot", "Bara potten"], ["mix", "Potten och 830 till"]], H.words, v => step(() => H.words = v)), p("Är potten tom används appens egna ord.", "soft"), el("div", { class: "lab" }, "Språk på appens ord"), seg([["sv", "Svenska"], ["en", "Engelska"], ["mix", "Blandat"]], H.lang, v => step(() => H.lang = v)), H.players.length > 5 && ["classic", "double", "question"].includes(H.mode) && [el("div", { class: "lab" }, "Falskspelare"), seg((H.players.length > 8 ? [1, 2, 3] : [1, 2]).map(n => [n, String(n)]), Math.min(H.fakes, H.players.length > 8 ? 3 : 2), v => step(() => H.fakes = v))], paste, btn("Lägg i potten", () => step(() => { H.extra = [...new Set([...H.extra, ...paste.value.split("\n").map(w => clean(w.replace(/^[•*-]\s*/, ""), 40)).filter(Boolean)])].slice(0, 200); paste.value = ""; }), "quiet")), how(H.mode)];
+      el("div", { class: "sheet" }, el("div", { class: "lab" }, "Orden kommer från"), seg([["pot", "Potten"], ["mix", "Allt"], ["maskin", "Ordmaskin"]], H.words, v => step(() => H.words = v)), p(H.words === "pot" ? "Bara era egna ord. Är potten tom används spelets 1 500 ord." : H.words === "mix" ? "Potten, 1 500 färdiga ord och Ordmaskinen huller om buller." : `Kokar ihop ord som kebabprogrammering. ${((themes(H.theme).length || bank.heads.length) * bank.tails.length).toLocaleString("sv")} ord just nu.`, "soft"), H.words !== "pot" && [el("label", { for: "tema" }, "Vad ska orden handla om?"), theme, p("Skriv teman med komma emellan. Tomt ger spelets egna.", "soft")], el("div", { class: "lab" }, "Språk på appens ord"), seg([["sv", "Svenska"], ["en", "Engelska"], ["mix", "Blandat"]], H.lang, v => step(() => H.lang = v)), H.players.length > 5 && ["classic", "double", "question"].includes(H.mode) && [el("div", { class: "lab" }, "Falskspelare"), seg((H.players.length > 8 ? [1, 2, 3] : [1, 2]).map(n => [n, String(n)]), Math.min(H.fakes, H.players.length > 8 ? 3 : 2), v => step(() => H.fakes = v))], paste, btn("Lägg i potten", () => step(() => { H.extra = [...new Set([...H.extra, ...paste.value.split("\n").map(w => clean(w.replace(/^[•*-]\s*/, ""), 40)).filter(Boolean)])].slice(0, 5000); paste.value = draft.lista = ""; }), "quiet")), how(H.mode)];
   }
   if (H.stage === "result") {
     const guessable = d.fakes.length && d.fakes.length < d.ids.length && res().caught.length && d.answer && ["classic", "pokerWord", "chaos"].includes(d.mode) && d.twist !== "decoy";

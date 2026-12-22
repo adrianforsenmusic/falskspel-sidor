@@ -1,11 +1,12 @@
 // Spellogiken, samma regler som i appen.
 const lines = async f => (await (await fetch(f)).text()).split("\n").filter(Boolean);
-export const bank = { packs: {}, pairs: [], questions: [], missions: [], gang: [] };
+export const bank = { packs: {}, pairs: [], questions: [], missions: [], gang: [], heads: [], tails: [] };
 export async function load() {
-  const [o, p, q, m, g] = await Promise.all(["ord.txt", "par.txt", "fragor.txt", "uppdrag.txt", "ganget.txt"].map(lines));
+  const [o, p, q, m, g, x] = await Promise.all(["ord.txt", "par.txt", "fragor.txt", "uppdrag.txt", "ganget.txt", "maskin.txt"].map(lines));
   let k = ""; for (const l of o) { if (l.startsWith("# ")) { bank.packs[k = l.slice(2)] = []; continue; } bank.packs[k].push(l.split("|")); }
   const s = a => a.map(l => l.split("|"));
   bank.pairs = s(p); bank.questions = s(q); bank.missions = s(m); bank.gang = s(g);
+  const cut = x.indexOf("# sist"); bank.heads = s(x.slice(1, cut)); bank.tails = s(x.slice(cut + 1));
 }
 export const PACKS = { jul: "Jul", nu: "Snackisar 2026", svenskt: "Så svenskt", kandis: "Svenska kändisar", varlden: "Världskändisar", karaktarer: "Karaktärer", film: "Film och tv", mat: "Mat och dryck", platser: "Platser", prylar: "Prylar", djur: "Djur och natur", folk: "Yrken och typer", knas: "Helt sjukt", efterfest: "Efterfesten", synder: "Hemliga synder", uppfinning: "Usla uppfinningar", musik: "Musik och fest", sport: "Sport och spel", poker: "Poker och kort", svart: "Riktigt svårt" };
 export const MODES = {
@@ -22,11 +23,19 @@ const any = a => a[rnd(a.length)];
 export const shuffle = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = rnd(i + 1); [a[i], a[j]] = [a[j], a[i]]; } return a; };
 function fresh(list, key, used) { let f = list.filter(x => !used.includes(key(x))); if (!f.length) { const all = new Set(list.map(key)); for (let i = used.length - 1; i >= 0; i--) if (all.has(used[i])) used.splice(i, 1); f = list; } const x = any(f); used.push(key(x)); return x; }
 export function gangWords(name) { const gen = /[sxz]$/i.test(name) ? name : name + "s"; return bank.gang.map(g => [g[0].replace("{ns}", gen).replace("{n}", name), g[1].replace("{ns}", name + "'s").replace("{n}", name)]); }
+export const themes = raw => [...new Map(String(raw ?? "").split(/[,;.\n]/).map(t => t.trim().slice(0, 24)).filter(Boolean).map(t => [t.toLowerCase(), t[0].toUpperCase() + t.slice(1)])).values()].slice(0, 72);
+/** Ordmaskinen: kebab + programmering. Med ett tema blir varje ord i temat ett förled. */
+function machine(o, i) {
+  const own = themes(o.theme), front = own.length ? own.map(t => [t, t]) : bank.heads;
+  return fresh(front.flatMap(h => bank.tails.map(t => ({ w: i ? h[1] + " " + t[1] : h[0].includes(" ") ? h[0] + "-" + t[0] : h[0] + t[0], c: "Ordmaskinen" }))), x => "maskin:" + x.w.toLowerCase(), o.used);
+}
 function word(o, i) {
+  if (o.words === "maskin") return machine(o, i);
   const pots = o.pot.map(w => ({ w, c: "Er egen pott" }));
   const gang = () => ({ w: any(gangWords(any(o.players).name))[i], c: "Någon här" });
   if (pots.length && (o.words === "pot" || rnd(2))) return fresh(pots, x => "pott:" + x.w.toLowerCase(), o.used);
   if (o.words !== "pot" && rnd(4) === 0) return gang();
+  if (o.words !== "pot" && rnd(6) === 0) return machine(o, i);
   const k = any(Object.keys(bank.packs)), x = fresh(bank.packs[k], x => k + ":" + x[0], o.used);
   return { w: x[i], c: PACKS[k] };
 }

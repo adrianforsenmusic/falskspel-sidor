@@ -799,6 +799,414 @@ Felskickat sms|Text to the wrong person|Mottagare|Recipient|1
 Smygäta|Sneaking a snack|Prassel|Rustling|1
 Tredje hjulet|Third wheel|Ett par|A couple|2
 Tidsoptimist|Always running late|Fem minuter|Five minutes|2
+Fis|Fart|Doft|Smell|1
+Snor|Snot|Grönt|Green|1
+Rap|Burp|Läsk|Soda|1
+Moppemage|Moped belly|Rund|Round|1
+Blöja|Nappy|Kladd|Mess|1
+Tuppkam|Mohawk|Vax|Wax|1
+Mullet|Mullet|Nacke|Neck|1
+Gubbrumpa|Old man's bum|Platt|Flat|1
+Stringtrosor|Thong|Snöre|String|1
+Kalsonger på huvudet|Pants on your head|Hatt|Hat|1
+Tandlös clown|Toothless clown|Cirkus|Circus|1
+Ful bebis|Ugly baby|Artig|Polite|1
+Hundbajspåse|Dog poo bag|Promenad|Walk|1
+Fotsvett|Foot sweat|Strumpa|Sock|1
+Öronvax|Earwax|Topp|Cotton bud|1
+Hängpung|Saggy pouch|Känguru|Kangaroo|2
+Dubbelhaka|Double chin|Selfie|Selfie|1
+Näshår|Nose hair|Pincett|Tweezers|1
+Monobryn|Monobrow|Panna|Forehead|1
+Kebabprogrammering|Kebab programming|Kod|Code|1
+Bajskorvsbingo|Poo bingo|Nummer|Numbers|1
+Gurkgympa|Cucumber gymnastics|Matta|Mat|1
+Korvkidnappning|Sausage kidnapping|Lösensumma|Ransom|1
+Pruttorkester|Fart orchestra|Dirigent|Conductor|1
+Räkmassage|Shrimp massage|Olja|Oil|1
+Mögelprovning|Mould tasting|Ost|Cheese|2
+Senapsdusch|Mustard shower|Gult|Yellow|1
+Falukorvshalsband|Sausage necklace|Smycke|Jewellery|1
+Tacosbegravning|Taco funeral|Fredag|Friday|1
+Köttbullskanon|Meatball cannon|Sikta|Aim|1
+Surströmmingsparfym|Rotten herring perfume|Flaska|Bottle|1
+Leverpastejsmask|Liver paté face mask|Hud|Skin|1
+Pannkaksfrisbee|Pancake frisbee|Kasta|Throw|1
+Bananpistol|Banana gun|Rån|Robbery|1
+Spagettiperuk|Spaghetti wig|Hår|Hair|1
+Makaronpolis|Macaroni police|Sirener|Sirens|1
+Gröttatuering|Porridge tattoo|Nål|Needle|2
+Potatisdejt|Potato date|Kärlek|Love|1
+Kaviarkram|Caviar cuddle|Tub|Tube|2
+Älgyoga|Moose yoga|Horn|Antlers|1
+Grisbalett|Pig ballet|Tyll|Tutu|1
+Hamsterfängelse|Hamster prison|Galler|Bars|1
+Kossa på rulltrappa|Cow on an escalator|Köpcentrum|Mall|1
+Tax med löshår|Dachshund with hair extensions|Lång|Long|1
+Get som revisor|Goat as an accountant|Siffror|Numbers|1
+Struts på dejt|Ostrich on a date|Hals|Neck|1
+Sengångare på maraton|Sloth running a marathon|Mål|Finish line|1
+Duva med ångest|Pigeon with anxiety|Torg|Square|1
+Flodhäst i hängmatta|Hippo in a hammock|Knak|Creak|1
+Igelkott som ballongförsäljare|Hedgehog selling balloons|Pang|Bang|1
+Ko i kostym|Cow in a suit|Möte|Meeting|1
+Räv på systemet|Fox at the liquor store|Kö|Queue|1
+Häst med tandställning|Horse with braces|Leende|Smile|1
+Krokodil hos frisören|Crocodile at the hairdresser|Sax|Scissors|1
+Pingvin i bastun|Penguin in the sauna|Svett|Sweat|1
+Katt med körkort|Cat with a driving licence|Ratt|Wheel|1
+Groda som sångcoach|Frog as a singing coach|Skala|Scale|2
+Säl i soffan|Seal on the sofa|Blöt|Wet|1
+Papegoja som avslöjar allt|Parrot that reveals everything|Skvaller|Gossip|1
+Nakenbad i januari|Skinny dipping in January|Is|Ice|1
+Naken på parkeringen|Naked in the car park|Biljett|Ticket|1
+Naken med ryggsäck|Naked with a backpack|Äventyr|Adventure|1
+Naken vid brandövningen|Naked at the fire drill|Larm|Alarm|1
+Bajsnödig på första dejten|Needing a poo on a first date|Bråttom|Hurry|1
+Bajsa i skogen|Pooping in the woods|Löv|Leaves|1
+Toapappret är slut|Out of toilet paper|Ropa|Shout|1
+Kräkas i en luftballong|Throwing up in a hot air balloon|Höjd|Height|1
+Fisa under yogan|Farting during yoga|Hunden|Downward dog|1
+Fisa på begravning|Farting at a funeral|Tyst|Silent|1
+Fisa i dykardräkt|Farting in a wetsuit|Bubblor|Bubbles|1
+Kissa på elstängsel|Peeing on an electric fence|Stöt|Shock|1
+Rapa alfabetet|Burping the alphabet|Bokstäver|Letters|1
+Slicka på en padda|Licking a toad|Vårta|Wart|2
+Peta näsan på bröllop|Picking your nose at a wedding|Foto|Photo|1
+Svettas genom skjortan|Sweating through your shirt|Intervju|Interview|1
+Fastna i en gunga|Stuck in a swing|Barn|Children|1
+Fastna i skinnbyxor|Stuck in leather trousers|Talk|Talcum|1
+Fastna med tungan i ett räcke|Tongue stuck to a railing|Frost|Frost|1
+Fastna i kattluckan|Stuck in the cat flap|Mage|Belly|1
+Fastna i en tröja i provrummet|Stuck in a jumper in the fitting room|Armar|Arms|1
+Gifta sig med fel tvilling|Marrying the wrong twin|Lika|Alike|2
+Gifta sig i en berg-och-dalbana|Marrying on a roller coaster|Skrik|Scream|1
+Fria på McDonalds|Proposing at McDonald's|Bricka|Tray|1
+Fria till fel person|Proposing to the wrong person|Knä|Knee|1
+Skilsmässofest med hoppborg|Divorce party with a bouncy castle|Luft|Air|1
+Svensexa på äldreboendet|Stag do at a care home|Rullator|Walker|1
+Möhippa på tippen|Hen do at the rubbish dump|Soppåse|Bin bag|1
+Dop i en jacuzzi|Baptism in a jacuzzi|Präst|Priest|1
+Bröllopstårta av leverpastej|Wedding cake made of paté|Våning|Tier|1
+Mormor på gymmet|Grandma at the gym|Kettlebell|Kettlebell|1
+Mormors tatuering|Grandma's tattoo|Bläck|Ink|1
+Mormor som dörrvakt|Grandma as a bouncer|Lista|List|1
+Morfar på Tinder|Grandpa on Tinder|Svajpa|Swipe|1
+Morfar i kroppsstrumpa|Grandpa in a body stocking|Tajt|Tight|1
+Farmor kör drift|Grandma drifting|Däck|Tyres|1
+Farbror utan byxor|Uncle without trousers|Kalas|Party|1
+Svärmor i sovrummet|Mother-in-law in the bedroom|Nyckel|Key|1
+Svärfar i badtunnan|Father-in-law in the hot tub|Ånga|Steam|1
+Pappas danssteg|Dad's dance moves|Armbågar|Elbows|1
+Lillebror som advokat|Little brother as your lawyer|Rätten|Court|1
+Granne i badrock|Neighbour in a bathrobe|Tidning|Newspaper|1
+Granne som spelar panflöjt|Neighbour who plays pan pipes|Vägg|Wall|1
+Chefen i tigerdräkt|Boss in a tiger costume|Ränder|Stripes|1
+Chefen gråter på toaletten|Boss crying in the toilet|Bås|Cubicle|1
+Kontorsbastu|Office sauna|Handduk|Towel|1
+Mötesrum utan dörr|Meeting room with no door|Fast|Trapped|2
+Lönesamtal i badkar|Salary talks in a bathtub|Skum|Foam|1
+Avgångsvederlag i godis|Severance pay in sweets|Påse|Bag|2
+Skrivarens hämnd|Revenge of the printer|Papper|Paper|1
+Kaffemaskinen har känslor|The coffee machine has feelings|Kopp|Cup|1
+Excel som religion|Excel as a religion|Rutor|Cells|2
+Statsministern i luciatåg|Prime minister in a Lucia procession|Ljus|Candles|1
+Kungen på bingolotto|The King on bingo night|Vinst|Win|1
+Drottningen kör moped|The Queen on a moped|Hjälm|Helmet|1
+Djävulen på mindfulness|The Devil doing mindfulness|Hetta|Heat|1
+Tomten på Ozempic|Santa on Ozempic|Bälte|Belt|1
+Tomten på Tinder|Santa on Tinder|Skägg|Beard|1
+Tomtens burnout|Santa's burnout|December|December|1
+Tandfen med skulder|The Tooth Fairy in debt|Mynt|Coins|1
+Påskharen i rehab|The Easter Bunny in rehab|Ägg|Eggs|1
+Dracula hos tandläkaren|Dracula at the dentist|Huggtand|Fang|1
+Zombie på yogaretreat|Zombie at a yoga retreat|Stel|Stiff|1
+Spöke med höjdskräck|Ghost afraid of heights|Lakan|Sheet|1
+Varulv hos vaxaren|Werewolf getting waxed|Päls|Fur|1
+Vampyr med järnbrist|Vampire with low iron|Blod|Blood|2
+Mumie i karusell|Mummy on a merry-go-round|Yr|Dizzy|1
+Enhörning på slakteri|Unicorn at the butcher's|Glitter|Glitter|2
+Drake med halsbränna|Dragon with heartburn|Eld|Fire|1
+Sjöjungfru på isbana|Mermaid on an ice rink|Fena|Fin|1
+Trollkarl i kassan på Ica|Wizard at the checkout|Stav|Wand|1
+Ninja med knarrande skor|Ninja with squeaky shoes|Smyga|Sneak|1
+Pirat med sjösjuka|Pirate with seasickness|Spy|Vomit|1
+Viking på spa|Viking at a spa|Gurka|Cucumber|1
+Riddare i kollektivtrafiken|Knight on public transport|Rustning|Armour|1
+Astronaut med klåda|Astronaut with an itch|Dräkt|Suit|1
+Cowboy på elsparkcykel|Cowboy on an e-scooter|Hatt|Hat|1
+Clown på begravning|Clown at a funeral|Näsa|Nose|1
+Mimare på telefonsupport|Mime on a helpline|Tyst|Silent|2
+Trollkarl som tappat kaninen|Magician who lost the rabbit|Hatt|Hat|1
+Sumobrottare i barnvagn|Sumo wrestler in a pram|Hjul|Wheels|1
+Bodybuilder med nalle|Bodybuilder with a teddy|Muskler|Muscles|1
+Maffiaboss på bakkurs|Mafia boss at baking class|Kakor|Cookies|1
+Lönnmördare med ishockeyfrilla|Assassin with a mullet|Hämnd|Revenge|2
+Präst på raveparty|Priest at a rave|Glowstick|Glow stick|1
+Munk med podcast|Monk with a podcast|Tystnad|Silence|2
+Polis på hoppborg|Police officer on a bouncy castle|Batong|Baton|1
+Brandman med eldrädsla|Firefighter afraid of fire|Slang|Hose|1
+Kirurg med hicka|Surgeon with hiccups|Skalpell|Scalpel|1
+Pilot som frågar om vägen|Pilot asking for directions|Karta|Map|1
+Tandläkare med dålig andedräkt|Dentist with bad breath|Munskydd|Mask|1
+Frisör med hämndbegär|Hairdresser out for revenge|Sax|Scissors|1
+Barnvakt som somnar först|Babysitter who falls asleep first|Saga|Bedtime story|1
+Domare med slagsida|Biased referee|Visselpipa|Whistle|2
+Taxichaufför utan ratt|Taxi driver without a wheel|Taxameter|Meter|1
+Meteorolog med skottkärra|Weather presenter with a wheelbarrow|Regn|Rain|2
+Rymdraket till Borås|Space rocket to a small town|Nedräkning|Countdown|1
+Ufo på Shell|UFO at a petrol station|Tanka|Refuel|1
+Tidsresa till en tråkig tisdag|Time travel to a boring Tuesday|Klocka|Clock|2
+Svart hål i kylskåpet|Black hole in the fridge|Slukar|Swallows|1
+Månen är av ost|The Moon is made of cheese|Hål|Holes|1
+Aliens som bara vill låna socker|Aliens who just want to borrow sugar|Ringklocka|Doorbell|1
+Robotdammsugare med agg|Robot vacuum with a grudge|Sladd|Cord|1
+Tvättmaskin som rymmer|Washing machine on the run|Vibrera|Vibrate|1
+Kylskåp som dömer dig|Fridge that judges you|Natt|Night|1
+Gps med attityd|Sat nav with attitude|U-sväng|U-turn|1
+Hiss med hissmusikallergi|Lift that's allergic to lift music|Våning|Floor|3
+Dansande sopbil|Dancing bin lorry|Tuta|Honk|1
+Flygande matta med böter|Flying carpet with a parking fine|Fransar|Fringe|1
+Ubåt med takfönster|Submarine with a skylight|Läcka|Leak|1
+Båt av knäckebröd|Boat made of crispbread|Sjunka|Sink|1
+Cykel utan sadel|Bike without a saddle|Aj|Ouch|1
+Segway på motorvägen|Segway on the motorway|Fil|Lane|1
+Rullstolsrace på akuten|Wheelchair race at the ER|Korridor|Corridor|1
+Kundvagnsrally|Shopping trolley rally|Hjul|Wheels|1
+Rullatordisco|Walking frame disco|Broms|Brake|1
+Tyst minut för en korv|Minute's silence for a hot dog|Senap|Mustard|1
+Kasta tårta på chefen|Throwing cake at your boss|Grädde|Cream|1
+Brottas i potatismos|Wrestling in mashed potato|Mjölk|Milk|1
+Bada i nacho-ost|Bathing in nacho cheese|Dopp|Dip|1
+Simma i gelé|Swimming in jelly|Darr|Wobble|1
+Sova i en skinksmörgås|Sleeping in a ham sandwich|Bröd|Bread|1
+Hus av prinskorv|House made of cocktail sausages|Vägg|Wall|1
+Tapeter av salami|Salami wallpaper|Skivor|Slices|1
+Kudde av lutfisk|Lutefisk pillow|Darrig|Wobbly|1
+Ögonskugga av ajvar|Ajvar eyeshadow|Rött|Red|2
+Läppstift av ketchup|Ketchup lipstick|Kyss|Kiss|1
+Deodorant av brieost|Brie deodorant|Armhåla|Armpit|1
+Hårgelé av majonnäs|Mayonnaise hair gel|Kam|Comb|1
+Kaffe med strumpsmak|Sock-flavoured coffee|Bryggare|Brewer|1
+Glass med sillsmak|Herring ice cream|Strut|Cone|1
+Smoothie på gårdagens kebab|Smoothie made of yesterday's kebab|Mixer|Blender|1
+Chips med tandkrämssmak|Toothpaste crisps|Mint|Mint|1
+Pizza med räkor och ånger|Pizza with prawns and regret|Kartong|Box|2
+Sushi från bensinmacken|Petrol station sushi|Risk|Risk|1
+Varm öl och kall kebab|Warm beer and cold kebab|Besvikelse|Disappointment|1
+Vegansk blodpudding|Vegan black pudding|Lingon|Lingonberry|2
+Tolv kokta ägg på flyget|Twelve boiled eggs on a plane|Lukt|Smell|1
+Äta en hel gurka på bussen|Eating a whole cucumber on the bus|Knapra|Crunch|1
+Äta spagetti med händerna|Eating spaghetti with your hands|Sås|Sauce|1
+Äta soppa med gaffel|Eating soup with a fork|Tålamod|Patience|1
+Äta tapeter|Eating wallpaper|Lim|Glue|1
+Dricka parfym|Drinking perfume|Hicka|Hiccup|1
+Dricka ur blomvasen|Drinking from the flower vase|Tulpan|Tulip|1
+Supa med prästen|Boozing with the priest|Nattvard|Communion|1
+Shotta välling|Doing shots of baby formula|Flaska|Bottle|1
+Champagne i gummistövlar|Champagne in wellies|Bubbel|Fizz|1
+Bakfull på barnkalas|Hungover at a kids' party|Ballonger|Balloons|1
+Bakfull på Liseberg|Hungover at a theme park|Snurra|Spin|1
+Bakfull på dop|Hungover at a baptism|Vatten|Water|1
+Bakfull i en ubåt|Hungover in a submarine|Periskop|Periscope|1
+Full på biblioteket|Drunk at the library|Hysch|Shh|1
+Full på föräldramötet|Drunk at the parents' evening|Lärare|Teacher|1
+Full som polisens talesperson|Drunk police spokesperson|Kamera|Camera|2
+Raggning på begravning|Flirting at a funeral|Änka|Widow|2
+Raggning på tandläkaren|Flirting with the dentist|Borr|Drill|1
+Raggning med powerpoint|Flirting by PowerPoint|Diagram|Chart|1
+Hångel i en container|Snogging in a skip|Sopor|Rubbish|1
+Hångel med löständer|Snogging with dentures|Glas|Glass|1
+Hångla med en spegel|Snogging a mirror|Imma|Mist|1
+Första dejten på tippen|First date at the dump|Återvinning|Recycling|1
+Första dejten med mamma|First date with Mum along|Pinsamt|Awkward|1
+Dejt med en docka|Date with a mannequin|Skyltfönster|Shop window|1
+Dejt i en likbil|Date in a hearse|Baksäte|Back seat|2
+Kärlek till en parkeringsautomat|In love with a parking meter|Mynt|Coins|1
+Förälskad i sin plåtslagare|In love with your tinsmith|Tak|Roof|2
+Svartsjuk på en kaktus|Jealous of a cactus|Kruka|Pot|1
+Dumpad av en Tamagotchi|Dumped by a Tamagotchi|Pip|Beep|1
+Dumpad via brevduva|Dumped by carrier pigeon|Vingar|Wings|1
+Sockor och inget annat|Socks and nothing else|Naken|Naked|1
+Badmössa på krogen|Swimming cap at the club|Gummi|Rubber|1
+Fallskärm av kalsonger|Parachute made of underpants|Hoppa|Jump|1
+Regnrock i duschen|Raincoat in the shower|Torr|Dry|1
+Smoking på stranden|Tuxedo on the beach|Sand|Sand|1
+Dykardräkt på krogen|Wetsuit at the pub|Simfötter|Flippers|1
+Tomteluva i juli|Santa hat in July|Varmt|Hot|1
+Skidpjäxor på dansgolvet|Ski boots on the dance floor|Klampa|Stomp|1
+Klackar i fjällen|High heels in the mountains|Topp|Summit|1
+Tajts på kyrkogården|Leggings at the graveyard|Lycra|Lycra|1
+Höfthållare till hunden|Girdle for the dog|Svans|Tail|2
+Peruk till marsvinet|Wig for the guinea pig|Bur|Cage|1
+Solarium för vampyrer|Tanning salon for vampires|Aska|Ash|1
+Gym för spöken|Gym for ghosts|Lyfta|Lift|2
+Dagis för gangstrar|Nursery for gangsters|Sandlåda|Sandpit|1
+Kör för hesa|Choir for people with sore throats|Noter|Sheet music|2
+Simskola för katter|Swimming school for cats|Klor|Chlorine|1
+Ålderdomshem för elsparkcyklar|Retirement home for e-scooters|Batteri|Battery|2
+Terapi för brödrostar|Therapy for toasters|Smulor|Crumbs|2
+Fängelse för mopeder|Prison for mopeds|Lås|Lock|1
+Kyrkogård för strumpor|Graveyard for socks|Ensam|Alone|1
+Nobelpriset i fylla|Nobel Prize in drunkenness|Medalj|Medal|1
+OS i tupplur|Olympic napping|Guld|Gold|1
+VM i skitsnack|Trash talk world championship|Final|Final|1
+SM i armhålefis|National armpit fart championship|Ljud|Sound|1
+Landslaget i att komma för sent|National team in being late|Klocka|Clock|1
+Schack med levande höns|Chess with live chickens|Kung|King|1
+Golf med ägg|Golf with eggs|Klubba|Club|1
+Boxning i kuddrum|Boxing in a pillow room|Fjädrar|Feathers|1
+Kurragömma på IKEA|Hide and seek at IKEA|Garderob|Wardrobe|1
+Kurragömma i tre veckor|Three-week hide and seek|Räkna|Count|1
+Sten sax påse om huset|Rock paper scissors for the house|Hand|Hand|1
+Poker med tomten|Poker with Santa|Säck|Sack|1
+All in på en femma|All in with a five|Bluff|Bluff|1
+Satsa sin svärmor|Betting your mother-in-law|Marker|Chips|1
+Monopol som slutar i slagsmål|Monopoly ending in a fight|Hotell|Hotel|1
+Bungyjump med gummisnodd|Bungee jump with a rubber band|Knäpp|Snap|1
+Fallskärmshopp med ryggsäcken fel|Skydiving with the wrong backpack|Matlåda|Lunchbox|1
+Surfa på en strykbräda|Surfing on an ironing board|Våg|Wave|1
+Åka skidor i en trappa|Skiing down the stairs|Steg|Steps|1
+Pulka på motorvägen|Sledging on the motorway|Snö|Snow|1
+Kanot i fontän|Canoe in a fountain|Paddel|Paddle|1
+Paddla till Danmark på en madrass|Paddling to Denmark on an airbed|Vatten|Water|1
+Flytta till en trädkoja|Moving into a treehouse|Stege|Ladder|1
+Bo i en container med åtta katter|Living in a container with eight cats|Kattsand|Litter|1
+Bo hos sitt ex mamma|Living with your ex's mum|Gästrum|Guest room|1
+Köpa en ö på fyllan|Buying an island when drunk|Palm|Palm tree|1
+Köpa en kamel på nätet|Buying a camel online|Puckel|Hump|1
+Sälja luft på burk|Selling canned air|Lock|Lid|2
+Sälja sin mammas soffa|Selling your mum's sofa|Kuddar|Cushions|1
+Byta namn till Kebab|Changing your name to Kebab|Pass|Passport|1
+Döpa sitt barn till Wifi|Naming your child Wi-Fi|Signal|Signal|1
+Döpa båten till Skilsmässan|Naming the boat Divorce|Brygga|Jetty|2
+Tatuera in en streckkod|Tattooing a barcode|Pip|Beep|1
+Tatuera in fel namn|Tattooing the wrong name|Ex|Ex|1
+Tatuera hela ansiktet på fyllan|Drunk face tattoo|Spegel|Mirror|1
+Raka av sig ögonbrynen|Shaving off your eyebrows|Penna|Pencil|1
+Operera in ett tredje öra|Getting a third ear|Hörlurar|Headphones|2
+Skaffa svans|Getting a tail|Vifta|Wag|1
+Växa en meter över natten|Growing a metre overnight|Byxor|Trousers|1
+Krympa i tvätten|Shrinking in the wash|Tröja|Jumper|1
+Vakna som en stol|Waking up as a chair|Sitta|Sit|1
+Vakna i en kebabkö|Waking up in a kebab queue|Vitlök|Garlic|1
+Vakna i Finland|Waking up in Finland|Färja|Ferry|1
+Vakna med mustasch|Waking up with a moustache|Överläpp|Upper lip|1
+Vakna mitt i sin egen operation|Waking up during your operation|Lampa|Lamp|2
+Vakna bredvid en skyltdocka|Waking up next to a mannequin|Plast|Plastic|1
+Prata med en lyktstolpe|Talking to a lamp post|Lyser|Shines|1
+Bråka med en staty|Arguing with a statue|Brons|Bronze|1
+Bråka med sin egen skugga|Fighting your own shadow|Sol|Sun|1
+Stämma sin hund|Suing your dog|Advokat|Lawyer|2
+Be om ursäkt till en dörr|Apologising to a door|Handtag|Handle|1
+Tappa mobilen i en gris|Dropping your phone inside a pig|Trynet|Snout|3
+Tappa löständerna i punchen|Dropping your dentures in the punch|Skål|Bowl|1
+Tappa ringen i toaletten|Dropping the ring in the toilet|Spola|Flush|1
+Tappa peruken på scen|Losing your wig on stage|Publik|Audience|1
+Svälja en nyckel|Swallowing a key|Vänta|Wait|1
+Svälja en fluga under talet|Swallowing a fly mid-speech|Hosta|Cough|1
+Låsa in sig på balkongen naken|Locked out on the balcony naked|Granne|Neighbour|1
+Låsa ute brudgummen|Locking out the groom|Dörr|Door|2
+Glömma sitt eget namn|Forgetting your own name|Presentera|Introduce|1
+Glömma byxorna hemma|Leaving your trousers at home|Blåsigt|Breezy|1
+Gråta på Burger King|Crying at Burger King|Pommes|Fries|1
+Gråta åt en trasig glass|Crying over a broken ice cream|Asfalt|Tarmac|1
+Skratta tills man kissar|Laughing until you pee|Blött|Wet|1
+Skrika på en gurka|Screaming at a cucumber|Kylskåp|Fridge|1
+Sjunga nationalsången i duschen baklänges|Singing the anthem backwards|Fana|Flag|2
+Rappa på en begravning|Rapping at a funeral|Mikrofon|Microphone|1
+Jodla på bussen|Yodelling on the bus|Alper|Alps|1
+Spela blockflöjt på fyllan|Drunk recorder playing|Skola|School|1
+Triangel-solo|Triangle solo|Pling|Ding|2
+Dödsmetall på dagis|Death metal at nursery|Vråla|Growl|1
+Dansband i helvetet|Dance band in hell|Dragspel|Accordion|1
+Opera på bensinmacken|Opera at the petrol station|Diesel|Diesel|1
+Techno i kyrkan|Techno in church|Orgel|Organ|1
+Dj:n som bara spelar fågelsång|DJ who only plays birdsong|Kvitter|Tweet|1
+Moshpit på äldreboendet|Mosh pit at the care home|Höft|Hip|1
+Limbo med ryggskott|Limbo with a bad back|Pinne|Stick|1
+Conga på akuten|Conga line at the ER|Kö|Queue|1
+Twerka på julbordet|Twerking on the Christmas buffet|Sill|Herring|1
+Ormtjusare med allergi|Snake charmer with allergies|Flöjt|Flute|2
+Bikupa som hatt|Beehive as a hat|Stick|Sting|1
+Getingbo i badbyxorna|Wasp nest in your trunks|Surr|Buzz|1
+Myror i brallan|Ants in your pants|Kliar|Itch|1
+Lus på bröllopsnatten|Lice on the wedding night|Schampo|Shampoo|2
+Mask i äpplet|Worm in the apple|Halv|Half|1
+Fästing på festen|Tick at the party|Pincett|Tweezers|1
+Råtta i pizzan|Rat in the pizza|Svans|Tail|1
+Mal i frimärkssamlingen|Moth in the stamp collection|Hål|Holes|3
+Tjur i porslinsbutik|Bull in a china shop|Kras|Crash|1
+Kamel på Systembolaget|Camel at the liquor store|Törst|Thirst|1
+Björn på campingen|Bear at the campsite|Tält|Tent|1
+Get på trampolin|Goat on a trampoline|Studs|Bounce|1
+Gås med ilska|Goose with rage|Väs|Hiss|1
+Svan på bussen|Swan on the bus|Vit|White|1
+Lama som livvakt|Llama as a bodyguard|Spotta|Spit|1
+Surikat som revisor|Meerkat as an auditor|Spana|Lookout|2
+Bäver på byggvaruhuset|Beaver at the DIY store|Plankor|Planks|1
+Mås med pommes|Seagull with chips|Hamn|Harbour|1
+Haj i badhuset|Shark at the swimming pool|Badvakt|Lifeguard|1
+Bläckfisk på handbollsplan|Octopus on a handball court|Armar|Arms|1
+Sköldpadda på uppkörning|Tortoise taking a driving test|Skal|Shell|1
+Kameleont på rutig filt|Chameleon on a tartan blanket|Färg|Colour|1
+Sommarstugedo i storm|Outhouse in a storm|Brädor|Boards|1
+Utedass med wifi|Outhouse with Wi-Fi|Hål|Hole|1
+Gyllene toalett|Golden toilet|Lyx|Luxury|1
+Bajamaja i backe|Portaloo on a slope|Tippa|Tip|1
+Blixt i bajamajan|Lightning in the portaloo|Festival|Festival|1
+Sopsäck som balklänning|Bin bag as a ball gown|Svart|Black|1
+Prinsessa med raggsockor|Princess in woolly socks|Slott|Castle|1
+Prins på kebabhak|Prince at the kebab shop|Tron|Throne|1
+Hemlig agent med tuta|Secret agent with a horn|Smyga|Sneak|1
+Bankrån med vattenpistol|Bank robbery with a water pistol|Valv|Vault|1
+Rån av godisautomat|Vending machine heist|Bilar|Gummies|1
+Tjuv som städar|Burglar who cleans|Mopp|Mop|1
+Världens sämsta alibi|The world's worst alibi|Polis|Police|1
+Sekt som dyrkar en brödkavel|Cult that worships a rolling pin|Deg|Dough|1
+Konspirationsteori om ketchup|Conspiracy theory about ketchup|Foliehatt|Tinfoil hat|1
+Kändis på Bauhaus|Celebrity at the DIY store|Skruv|Screw|1
+Bolibompa klockan tre på natten|Children's TV at three in the morning|Drake|Dragon|1
+Melodifestivalen med bara getter|Song contest with only goats|Bräka|Bleat|1
+Allsång på Skansen i hagel|Open-air singalong in hail|Paraply|Umbrella|1
+Midsommarstång på fel håll|Maypole upside down|Blommor|Flowers|1
+Raket i vardagsrummet|Firework in the living room|Gardin|Curtain|1
+Julgran i juli|Christmas tree in July|Barr|Needles|1
+Pepparkakshus med bostadsrätt|Gingerbread house with a mortgage|Ränta|Interest|2
+Kräftskiva i öknen|Crayfish party in the desert|Dill|Dill|1
+Studentflak utan bromsar|Graduation truck without brakes|Tuta|Honk|1
+Vinterbad med svärfar|Ice bath with your father-in-law|Vak|Hole in the ice|1
+Husvagn på en kyrkogård|Caravan in a graveyard|Förtält|Awning|2
+Charter till Borlänge|Package holiday to nowhere|Strand|Beach|1
+All inclusive i ett fängelse|All inclusive in a prison|Armband|Wristband|1
+Tarmrening på gruppresa|Colon cleanse on a group tour|Buss|Coach|2
+Magsjuk i en luftballong|Stomach bug in a hot air balloon|Korg|Basket|1
+Massage av en främling på tåget|Massage from a stranger on the train|Axlar|Shoulders|1
+Spa i en diskho|Spa in a kitchen sink|Kran|Tap|1
+Zumba med brutet ben|Zumba with a broken leg|Gips|Plaster|1
+Gipsad från topp till tå|Plastered head to toe|Kryckor|Crutches|1
+Tejpa fast sin chef|Taping your boss to a chair|Rulle|Roll|1
+Limma fast handen i pannan|Gluing your hand to your forehead|Tub|Tube|1
+Hoppa studsmatta med feber|Trampolining with a fever|Termometer|Thermometer|1
+Äggkastning på släktträffen|Egg throwing at the family reunion|Gula|Yolk|1
+Kuddkrig med betongkudde|Pillow fight with a concrete pillow|Tung|Heavy|1
+Snorkla i bubbelpoolen|Snorkelling in the hot tub|Mask|Mask|1
+Synkroniserad simning på torra land|Synchronised swimming on dry land|Näsklämma|Nose clip|2
+Sova stående på tunnelbanan|Sleeping upright on the metro|Stång|Pole|1
+Kissnödig i rymddräkt|Needing a wee in a space suit|Blixtlås|Zip|1
+Knäcka ägg med rumpan|Cracking eggs with your bum|Skal|Shell|1
+Öppna öl med ögat|Opening a beer with your eye|Kapsyl|Cap|1
+Bära hem en soffa på huvudet|Carrying a sofa home on your head|Trappor|Stairs|1
+Rulla nedför en backe i en tunna|Rolling downhill in a barrel|Snurr|Spin|1
+Elchock på partydans|Electric shock while dancing|Hår|Hair|2
+Besatt av en symaskin|Possessed by a sewing machine|Tråd|Thread|2
+Uppfostrad av måsar|Raised by seagulls|Skrik|Screech|1
+Allergisk mot sig själv|Allergic to yourself|Nysa|Sneeze|1
+Ha två vänsterfötter|Having two left feet|Skor|Shoes|1
+Armar som spagetti|Arms like spaghetti|Slappt|Floppy|1
+Hjärna av gelé|Brain made of jelly|Tänka|Think|1
+Rumpa av stål|Bum of steel|Squats|Squats|1
+Magrutor av plast|Plastic six-pack|Strand|Beach|1
 # musik
 Dancing Queen|Dancing Queen|Sjutton|Seventeen|1
 Techno|Techno|Mörker|Dark|1

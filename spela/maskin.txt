@@ -1,0 +1,144 @@
+# forst
+Kebab|Kebab
+Bastu|Sauna
+Älg|Moose
+Mormors|Grandma
+Korv|Sausage
+Naken|Naked
+Tomte|Santa
+Husvagns|Caravan
+Räk|Shrimp
+Bingo|Bingo
+Fotsvetts|Foot sweat
+Dansbands|Dance band
+Zombie|Zombie
+Svärmors|Mother-in-law
+Kossa|Cow
+Midsommar|Midsummer
+Bajamaje|Portaloo
+Surströmmings|Rotten herring
+Vampyr|Vampire
+Hamster|Hamster
+Mustasch|Moustache
+Prutt|Fart
+Tax|Dachshund
+Gurk|Cucumber
+Raggar|Greaser
+Bakfylle|Hangover
+Rymd|Space
+Poker|Poker
+Ananas|Pineapple
+Peruk|Wig
+Moped|Moped
+Majonnäs|Mayonnaise
+Bröllops|Wedding
+Clown|Clown
+Skinksmörgås|Ham sandwich
+Kung|King
+Gåshuds|Goosebump
+Julbords|Christmas buffet
+Karaoke|Karaoke
+Pingvin|Penguin
+Löständer|Denture
+Hoppborgs|Bouncy castle
+Sengångar|Sloth
+Kaktus|Cactus
+Viking|Viking
+Potatis|Potato
+Ninja|Ninja
+Lakrits|Liquorice
+Skilsmässo|Divorce
+Badboll|Beach ball
+Struts|Ostrich
+Snus|Snuff
+Kaviar|Caviar
+Ormbunks|Fern
+Tandfe|Tooth fairy
+Marsvins|Guinea pig
+Nörd|Nerd
+Åsne|Donkey
+Köttbulls|Meatball
+Lutfisk|Lutefisk
+Discokule|Disco ball
+Sjöjungfru|Mermaid
+Flodhäst|Hippo
+Makaron|Macaroni
+Grannfejds|Neighbour feud
+Trädkoje|Treehouse
+Rullator|Walking frame
+Enhörnings|Unicorn
+Prinskorvs|Cocktail sausage
+Tango|Tango
+Pannkaks|Pancake
+Fyllecell|Drunk tank
+# sist
+programmering|programming
+begravning|funeral
+yoga|yoga
+polis|police
+terapi|therapy
+olympiad|olympics
+massage|massage
+kör|choir
+maffia|mafia
+tatuering|tattoo
+parfym|perfume
+balett|ballet
+rån|heist
+kanon|cannon
+dejting|dating
+fängelse|prison
+advokat|lawyer
+religion|religion
+kidnappning|kidnapping
+frisör|hairdresser
+opera|opera
+dräkt|costume
+brottning|wrestling
+smuggling|smuggling
+symfoni|symphony
+podcast|podcast
+semester|holiday
+diet|diet
+hypnos|hypnosis
+exorcism|exorcism
+kurs|class
+museum|museum
+kasino|casino
+strippa|stripper
+utredning|investigation
+influencer|influencer
+simning|swimming
+revolution|revolution
+fobi|phobia
+rally|rally
+kram|cuddle
+safari|safari
+tribunal|tribunal
+dans|dance
+fabrik|factory
+förbud|ban
+allergi|allergy
+mästerskap|championship
+rymning|escape
+duell|duel
+spa|spa
+konferens|conference
+sekt|cult
+raket|rocket
+robot|robot
+poesi|poetry
+bank|bank
+mardröm|nightmare
+karneval|carnival
+uppror|uprising
+detektiv|detective
+kyss|kiss
+operation|surgery
+auktion|auction
+frukost|breakfast
+parad|parade
+hotell|hotel
+tårta|cake
+app|app
+hämnd|revenge
